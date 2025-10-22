@@ -1,0 +1,80 @@
+{
+  "chart_data": [
+    {
+      "label": "6 Hafta Önce",
+      "company": 0,
+      "competitor1": 0,
+      "competitor2": 0,
+      "competitor3": 0
+    },
+    {
+      "label": "5 Hafta Önce",
+      "company": 0,
+      "competitor1": 0,
+      "competitor2": 0,
+      "competitor3": 0.4
+    },
+    {
+      "label": "4 Hafta Önce",
+      "company": 0,
+      "competitor1": 0.1,
+      "competitor2": 0,
+      "competitor3": 0.4
+    },
+    {
+      "label": "3 Hafta Önce",
+      "company": 0.1,
+      "competitor1": 0.0,
+      "competitor2": 0,
+      "competitor3": 0.5
+    },
+    {
+      "label": "2 Hafta Önce",
+      "company": 0.1,
+      "competitor1": 0.1,
+      "competitor2": 0.1,
+      "competitor3": 0.5
+    },
+    {
+      "label": "Bu Hafta",
+      "company": 0.0,
+      "competitor1": 0.1,
+      "competitor2": 0.4,
+      "competitor3": 0.3
+    }
+  ],
+  "insights": {
+    "best_week": {
+      "name": "2 Hafta Önce",
+      "rate": 0.1
+    },
+    "best_competitor": {
+      "name": "luxuryinvestgroupuk",
+      "rate": 0.4
+    },
+    "growth_trend": 0
+  },
+  "main_account": {
+    "username": "rotasinvestment",
+    "followers": 2959,
+    "engagement_rate": 0.1
+  },
+  "competitors": [
+    {
+      "username": "ingiltereinvestments",
+      "followers": 14896,
+      "engagement_rate": 0.08
+    },
+    {
+      "username": "piccadillyestates",
+      "followers": 19286,
+      "engagement_rate": 0.22
+    },
+    {
+      "username": "luxuryinvestgroupuk",
+      "followers": 7003,
+      "engagement_rate": 0.41
+    }
+  ],
+  "last_updated": "2025-10-22T21:26:52.552072"
+}

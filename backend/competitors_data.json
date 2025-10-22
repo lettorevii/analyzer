@@ -1,0 +1,81 @@
+{
+  "competitors": [
+    {
+      "id": "ingiltereinvestments",
+      "name": "@ingiltereinvestments",
+      "avatar": "https://instagram.fist7-1.fna.fbcdn.net/v/t51.2885-19/431286233_773287040932571_6518623104311392590_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=instagram.fist7-1.fna.fbcdn.net&_nc_cat=111&_nc_oc=Q6cZ2QEtpqla4W251XsB_230847DOQ5EgHTFjlK9tz7s84N54BJCdwaOZMg04DUY9wMqL70&_nc_ohc=q0obtYrp7OgQ7kNvwFvibPs&_nc_gid=oDrXvzM0mYrjqF-A9Us9fA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afe1IhsMEHy6ZZREX1Rco-etvI4edWgNoYfAYl9xcjDqxQ&oe=68FF0534&_nc_sid=8b3546",
+      "followers": 14896,
+      "weeklyGrowth": 5.2,
+      "totalPosts": 589,
+      "avgLikes": 11,
+      "engagementRate": 0.08,
+      "trend": [
+        6,
+        13,
+        24,
+        7,
+        6,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "piccadillyestates",
+      "name": "@piccadillyestates",
+      "avatar": "https://instagram.fist7-2.fna.fbcdn.net/v/t51.2885-19/476168284_600735786219122_8317038101322226989_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4zMzIuYzIifQ&_nc_ht=instagram.fist7-2.fna.fbcdn.net&_nc_cat=102&_nc_oc=Q6cZ2QFLysLGOrWzeAjAycfVBEdV1sj7u9k58m_CuO7i7vZMjn63b7qQZ5AEr0KxOEt_C98&_nc_ohc=0t7zaWZZTcAQ7kNvwEw2LZD&_nc_gid=Vc8KXKFt6F9mSSWZ4q_d0Q&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfeGF-kwUGe69VYcxDnzZ19T5cVt38qtM83NZUi1AE85gA&oe=68FEEB9D&_nc_sid=8b3546",
+      "followers": 19286,
+      "weeklyGrowth": 5.2,
+      "totalPosts": 359,
+      "avgLikes": 39,
+      "engagementRate": 0.22,
+      "trend": [
+        5,
+        6,
+        10,
+        113,
+        28,
+        220,
+        21
+      ]
+    },
+    {
+      "id": "luxuryinvestgroupuk",
+      "name": "@luxuryinvestgroupuk",
+      "avatar": "https://instagram.fist20-2.fna.fbcdn.net/v/t51.2885-19/471776858_1207073110789618_3590610587326715084_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby44MTEuYzIifQ&_nc_ht=instagram.fist20-2.fna.fbcdn.net&_nc_cat=110&_nc_oc=Q6cZ2QElmgtygutxVTLDxBq_dNzrxVIJn_67N6PH4G48ngEucasibHlqoRuLpUmzoUgH9Ns&_nc_ohc=UUbtCBm3qBwQ7kNvwHLyJTq&_nc_gid=FMLnwafUJxI9BAXsC8HnBA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AffEUvulGhfdCZeAV5pcQ0JDrBgPOXQCoCtfiGm_NTDhoA&oe=68FEF86B&_nc_sid=8b3546",
+      "followers": 7003,
+      "weeklyGrowth": 5.2,
+      "totalPosts": 525,
+      "avgLikes": 23,
+      "engagementRate": 0.41,
+      "trend": [
+        17,
+        14,
+        24,
+        25,
+        33,
+        23,
+        26
+      ]
+    },
+    {
+      "id": "rpaproperty",
+      "name": "@rpaproperty",
+      "avatar": "https://instagram.fist7-1.fna.fbcdn.net/v/t51.2885-19/491458446_18037429238553030_6481482594550855988_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDQzLmMyIn0&_nc_ht=instagram.fist7-1.fna.fbcdn.net&_nc_cat=106&_nc_oc=Q6cZ2QGyP_G2LYjM_500ErNXrU1D8Midyj3esxyrfA0-HXPdkm0f5MFBZ1r3DFZakYJWeD4&_nc_ohc=zjSZ0yq2tzAQ7kNvwFVtVLq&_nc_gid=imDN9CFghoZCOMtnL5BLSw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfesLVhv45sKwQ4qbvu2_qi3aVZvgtSTW6bC0GtEe-afmA&oe=68FEEF4E&_nc_sid=8b3546",
+      "followers": 4039,
+      "weeklyGrowth": 5.2,
+      "totalPosts": 277,
+      "avgLikes": 10,
+      "engagementRate": 0.26,
+      "trend": [
+        5,
+        7,
+        0,
+        7,
+        9,
+        11,
+        8
+      ]
+    }
+  ],
+  "last_updated": "2025-10-22T21:16:30.421043"
+}
